@@ -38,7 +38,7 @@ Kaikki näyttää olevan paikallaan ja hello10.py on lisätty.
 Kokeilin tehdä muutoksen poistamalla python tiedoston sekä readme tiedoston. 
 Tämän jälkeen ajoin komennon git reset --hard ja se resetoi tilan viimeiseen committiin, jossa olin lisännyt python tiedoston.
 
-Eli komento siis toi tiedostot takaisin, alla vielä havainnollistava kuva:
+Eli komento siis toi tiedostot takaisin, alla vielä havainnollistava kuva.
 
 <img width="657" height="190" alt="image" src="https://github.com/user-attachments/assets/5436845b-ac8c-4f35-9ab4-35c230b76230" />
 
@@ -68,5 +68,12 @@ Seuraavaksi muutin ansiblen paketit roolia niin, että se asentaa paketin ncdu, 
 <img width="467" height="139" alt="image" src="https://github.com/user-attachments/assets/492bad34-6086-49e4-9a5e-5d4e9073da42" />
 
 Nyt kun paketti oli asennettu ansiblella, tein commitin uudelle versiolle komennolla `git add . && git commit`
+Ja komennolla `git log --patch`, voidaan taas nähdä, mitä muutoksia on tehty.
 
-## tehtävä f)
+<img width="796" height="379" alt="image" src="https://github.com/user-attachments/assets/1348ad71-8570-4a77-bba2-fa71d96b2400" />
+
+## Lähteet
+
+Karvinen, T. 2026. Palvelinten hallinta. Luento 26.11.2026. Haaga-Helia ammattikorkeakoulu. Helsinki.
+
+Karvinen, T. 2026. Palvelinten hallinta. Luettavissa: https://terokarvinen.com/palvelinten-hallinta/. Luettu: 27.11.2026.
