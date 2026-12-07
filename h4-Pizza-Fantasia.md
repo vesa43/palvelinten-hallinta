@@ -29,6 +29,9 @@ Asensin tehtävää varten chrony paketin, ja testasin sen asennuksen käyttäm�
 Jotta chrony asennus voitaisiin tehdä puhtaalta pöydältä ansiblella poistin vielä chronyn komennolla `sudo apt purge chrony`
 
 Tämän jälkeen tein kansiot ansiblea varten komennolla `mkdir -p roles/chrony/tasks/main.yml`.
+
+**Korjaus** *`mkdir -p roles/chrony/tasks` ja `micro roles/chrony/tasks/main.yml` 8.12.2026* 
+
 Muokkasin tiedoston näyttämään seuraavalta:
 
 <img width="256" height="116" alt="image" src="https://github.com/user-attachments/assets/355e338c-a76a-4bcc-82e7-f205bb19be13" />
